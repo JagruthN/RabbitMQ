@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RabbitMQ Queue Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+    <div class="container">
+        <h1>RabbitMQ Queue Manager</h1>
+        <form id="vhost-form">
+            <div id="vhost-list">
+                <!-- Vhosts will be populated here -->
+            </div>
+        </form>
+        <div id="queues-section" style="display:none;">
+            <h2>Queues</h2>
+            <table id="queues-table">
+                <thead>
+                    <tr>
+                        <th>Queue Name</th>
+                        <th>Message Count</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Queues will be populated here -->
+                </tbody>
+            </table>
+        </div>
+        <div id="notification"></div>
+    </div>
+    <script>
+    function logout() {
+        localStorage.removeItem('auth_token');
+        window.location.href = 'login.html';
+    }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

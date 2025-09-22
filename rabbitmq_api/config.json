@@ -1,0 +1,13 @@
+{
+    "users":[
+        {
+            "username":"jagruth",
+            "password":"test@123"
+        },
+        {
+            "username":"arnav",
+            "password":"password@123"
+        }
+    ],
+    "secret_key":"secret_key_123"
+}
